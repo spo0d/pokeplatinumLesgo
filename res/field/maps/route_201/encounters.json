@@ -7,7 +7,7 @@
         },
         {
             "level": 2,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_VICTINI"
         },
         {
             "level": 3,
@@ -23,7 +23,7 @@
         },
         {
             "level": 3,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_VICTINI"
         },
         {
             "level": 3,
@@ -31,7 +31,7 @@
         },
         {
             "level": 3,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_VICTINI"
         },
         {
             "level": 2,
@@ -39,7 +39,7 @@
         },
         {
             "level": 2,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_VICTINI"
         },
         {
             "level": 2,
@@ -47,7 +47,7 @@
         },
         {
             "level": 2,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_VICTINI"
         }
     ],
     "swarms": [
@@ -56,11 +56,11 @@
     ],
     "day": [
         "SPECIES_STARLY",
-        "SPECIES_BIDOOF"
+        "SPECIES_VICTINI"
     ],
     "night": [
         "SPECIES_KRICKETOT",
-        "SPECIES_BIDOOF"
+        "SPECIES_VICTINI"
     ],
     "radar": [
         "SPECIES_NIDORAN_M",
@@ -76,15 +76,15 @@
     "unown_table": 0,
     "ruby": [
         "SPECIES_STARLY",
-        "SPECIES_BIDOOF"
+        "SPECIES_VICTINI"
     ],
     "sapphire": [
         "SPECIES_STARLY",
-        "SPECIES_BIDOOF"
+        "SPECIES_VICTINI"
     ],
     "emerald": [
         "SPECIES_STARLY",
-        "SPECIES_BIDOOF"
+        "SPECIES_VICTINI"
     ],
     "firered": [
         "SPECIES_GROWLITHE",
@@ -92,7 +92,7 @@
     ],
     "leafgreen": [
         "SPECIES_STARLY",
-        "SPECIES_BIDOOF"
+        "SPECIES_VICTINI"
     ],
     "surf_rate": 0,
     "surf_encounters": [
