@@ -1,0 +1,28 @@
+{
+    "name": "Wide Guard",
+    "description": [
+        "The user and its\n",
+        "allies are protected\n",
+        "from wide-ranging\n",
+        "attacks for one\n",
+        "turn."
+    ],
+    "class": "CLASS_STATUS",
+    "type": "TYPE_ROCK",
+    "power": 0,
+    "accuracy": 0,
+    "pp": 10,
+    "effect": {
+        "type": "BATTLE_EFFECT_WIDE_GUARD",
+        "chance": 0
+    },
+    "range": "RANGE_USER_SIDE",
+    "priority": 3,
+    "flags": [
+        "MOVE_FLAG_SNATCH"
+    ],
+    "contest": {
+        "effect": "CONTEST_EFFECT_MAX_VOLTAGE_ADVANTAGE",
+        "type": "CONTEST_TYPE_TOUGH"
+    }
+}
